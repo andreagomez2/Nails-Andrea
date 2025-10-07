@@ -1,0 +1,24 @@
+.colorUno{
+    background-color: #e35283;
+
+}
+.colorDos{
+    background-color: #b14294;
+
+}
+.colorTres{
+background-color: #ff736f;
+}
+
+.fuente {
+  font-family: "Pinyon Script", cursive;
+  font-weight: 500;
+  font-style: normal;
+}
+.fondo{
+    background-image: url("../img/fondo.webp");
+    background-size: cover;
+    background-position: top center;
+    background-attachment: fixed;
+    padding: 25%;
+}
